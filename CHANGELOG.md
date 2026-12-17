@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 1.2.5 - 2026-12-17
+
+### Changed
+
+- Updated the version of dev docker images `68publishers/php` to `8.4-unit-dev-1.1.4` and `8.4-cli-dev-1.1.4` and production images to `8.4-unit-prod-1.1.4` and `8.4-cli-prod-1.1.4` (PHP 8.4.29 security release, Alpine 3.25, fixes libxml2 CVE-2026-11979, CVE-2026-86138, CVE-2026-86139, CVE-2026-86140, CVE-2026-86142, CVE-2026-86143 and CVE-2026-86144).
+
 ## 1.2.4 - 2026-11-19
 
 ### Changed
